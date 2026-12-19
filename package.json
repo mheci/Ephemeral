@@ -5,7 +5,7 @@
   "description": "Privacy-first disposable Firefox containers",
   "type": "module",
   "engines": {
-    "node": ">=22.12"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "build": "node scripts/build.mjs",
